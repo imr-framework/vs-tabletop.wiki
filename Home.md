@@ -3,3 +3,11 @@ The Virtual Scanner Tabletop Games provide easy-to-use browser games or simulati
 
 ## Install
 For installation, please take a look at the [readme](https://github.com/imr-framework/vs-tabletop/blob/main/README.md).
+
+## Login
+For any issues related to login credentials not carrying through multiple sessions on a web browser and Heroku, please see this [issue](https://github.com/imr-framework/vs-tabletop/issues/3)
+
+## Suggestions
+For any suggestions, please report an issue or email imr.framework2018@gmail.com
+
+
