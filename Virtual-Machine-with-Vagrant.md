@@ -31,8 +31,8 @@ a) If you do not want the latest, you can edit the `install.sh` script line 76 t
 
 b)If you want to try another OS like Centos or Windows Server, please visit [here](https://app.vagrantup.com/boxes/search). The dependencies for operating systems other than MacOS, Windows 10, and Ubuntu have NOT been tested. 
 
-6. Once it is successfully installed, then you should see the following:
-![image](https://github.com/imr-framework/vs-tabletop/assets/30870273/61ba9fe2-210f-4f55-993c-58ff13d34096)
+6. Once it is successfully installed, then you should see `Installation complete` message.
+
 
 7. ssh into the VM using the command: `vagrant ssh`. The output should like this: 
 ![image](https://github.com/imr-framework/vs-tabletop/assets/30870273/acfd19ab-810b-47fa-bb52-c5b4d23ac014)
