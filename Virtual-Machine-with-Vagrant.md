@@ -34,7 +34,7 @@ b)If you want to try another OS like Centos or Windows Server, please visit [her
 6. Once it is successfully installed, then you should see `Installation complete` message.
 
 
-7. ssh into the VM using the command: `vagrant ssh`. The output should like this: 
+7. ssh into the VM using the command: `vagrant ssh`. The output should look like this: 
 ![image](https://github.com/imr-framework/vs-tabletop/assets/30870273/acfd19ab-810b-47fa-bb52-c5b4d23ac014)
 
 8. CD into the vstabletop-main folder using: `cd /opt/games/vs-tabletop-main/`
