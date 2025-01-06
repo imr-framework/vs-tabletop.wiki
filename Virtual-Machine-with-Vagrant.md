@@ -73,11 +73,15 @@ Password:vagrant
 20. If you would like to use this setup for coding, please install VS code from [here](https://code.visualstudio.com/download). Follow instructions [here](https://medium.com/@lopezgand/connect-visual-studio-code-with-vagrant-in-your-local-machine-24903fb4a9de) to set it up.
 If there are any issues, please report. The authors are more than happy to support or extend the wiki to support VS code or [Pycharm](https://www.jetbrains.com/help/pycharm/vagrant.html).  
 
+If you have trouble logging into VS code on the VM, check if you are missing the "private_key" file under .vagrant/machines/default/virtualbox/ If yes, then use the private_key in the installation folder.
+
 21. If you need to push changes to the GitHub repo, please fork and PR. If you are a contributor already, then you need to let the VM know your Git credentials, before pushing:
 
 `git config --global user.name "Your Name"`
 
 `git config --global user.email "youremail@yourdomain.com"`
+
+
 
 
 
